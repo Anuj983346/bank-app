@@ -1,0 +1,3 @@
+rootProject.name = 'bank-monorepo'
+include 'backend'
+include 'frontend'
